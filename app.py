@@ -14,7 +14,7 @@ from PIL import Image, ImageOps
 # 1. NOME E CONFIGURAÇÃO DA APLICAÇÃO
 # ==========================================
 APP_NAME = "FinScan" 
-APP_SUBTITLE = "Identificação Inteligente de Espécies Marinhas"
+APP_SUBTITLE = "Identificação Inteligente de Espécies Nativas e Invasoras na Costa Portuguesa"
 
 st.set_page_config(
     page_title=f"{APP_NAME} — {APP_SUBTITLE}",
